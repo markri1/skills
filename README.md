@@ -1,20 +1,20 @@
 # Skills
 
-A collection of Codex skills I’ve made and shared publicly because I think others might find them useful. Each skill captures a repeatable workflow for a specific task and may include references or scripts to support it.
+A collection of skills I’ve found helpful and wanted to share. Use them with the tools you prefer. Each skill describes a repeatable workflow and may include references or scripts.
 
 ## Using a skill
 
-Open the skill’s folder and read its `SKILL.md` for what it does and what it needs. In Codex, ask to install the skill from its GitHub folder. Once installed, mention it by name in your prompt, such as `$blender-scene-polish`.
+Start with the `SKILL.md` in the skill’s folder. Give the instructions to your assistant or follow them yourself. The skill lists any apps or runtimes its scripts need.
 
 ## Available skills
 
 ### Blender Scene Polish
 
-Refine an existing Blender scene while preserving its intended style. The skill guides Codex through inspecting the scene, saving a recoverable copy, and refining composition, lighting, and materials to match your brief. The bundled Blender Python scripts inspect scene settings and dependencies, compare Cycles and Eevee renders, and resume interrupted animation renders from saved PNG frames.
+Refine an existing Blender scene while preserving its intended style. The workflow covers inspecting the scene, saving a recoverable copy, and refining composition, lighting, and materials to match your brief. The bundled Blender Python scripts inspect scene settings and dependencies, compare Cycles and Eevee renders, and resume interrupted animation renders from saved PNG frames.
 
-Try this in Codex with your scene open:
+Example prompt
 
-> Use $blender-scene-polish to review this scene from its final camera, refine the lighting while preserving the framing, and produce a comparison render.
+> Follow the Blender Scene Polish instructions to review this scene from its final camera, refine the lighting while preserving the framing, and produce a comparison render.
 
 The comparison, PNG resume, and MP4 export workflows were tested on a simple scene in Blender 5.3. MP4 audio preservation was outside the scope of that test.
 
