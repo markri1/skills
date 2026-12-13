@@ -1,0 +1,4 @@
+interface:
+  display_name: "UI Cinematography"
+  short_description: "Create cinematic UI trailers from live product interactions"
+  default_prompt: "Use $ui-cinematography to create a silent, gently moving trailer of this product’s best interactions."
